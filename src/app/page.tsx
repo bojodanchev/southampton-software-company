@@ -23,10 +23,36 @@ export default function NewMerlinLanding() {
     { title: 'Automation & AI', desc: 'n8n, Playwright, Twilio, OpenAI—operational automations that shave hours, add revenue.', icon: (<svg viewBox="0 0 24 24" className="w-7 h-7" fill="none" stroke="currentColor" strokeWidth="1.5"><circle cx="12" cy="12" r="3" /><path d="M19.4 15a7.5 7.5 0 0 0 0-6M4.6 9a7.5 7.5 0 0 0 0 6M9 4.6a7.5 7.5 0 0 0 6 0M9 19.4a7.5 7.5 0 0 0 6 0" /></svg>) },
   ];
 
-  const caseStudies = [
-    { name: 'E‑commerce Revamp', metric: '+38% conversion', blurb: 'Next.js storefront + Stripe + speed optimizations. Lighthouse 95+/100.', image: 'https://source.unsplash.com/600x400/?ecommerce,website' },
-    { name: 'AI Support Agent', metric: '−52% tickets', blurb: 'n8n + OpenAI workflow that resolves common issues and escalates the rest.', image: 'https://source.unsplash.com/600x400/?ai,chatbot' },
-    { name: 'Fintech Landing', metric: '+2.1x sign‑ups', blurb: 'High‑tempo landing page with crisp copy and event‑level analytics.', image: 'https://source.unsplash.com/600x400/?finance,website' },
+  type CaseStudy = {
+    name: string;
+    metric: string;
+    blurb: string;
+    url: string;
+    image: string;
+  };
+
+  const caseStudies: CaseStudy[] = [
+    {
+      name: 'Stripe',
+      metric: 'stripe.com',
+      blurb: 'Payments infrastructure for the internet.',
+      url: 'https://stripe.com',
+      image: 'https://s.wordpress.com/mshots/v1/https://stripe.com?w=800',
+    },
+    {
+      name: 'Notion',
+      metric: 'notion.so',
+      blurb: 'Connected workspace for teams and docs.',
+      url: 'https://www.notion.so',
+      image: 'https://s.wordpress.com/mshots/v1/https://www.notion.so?w=800',
+    },
+    {
+      name: 'Vercel',
+      metric: 'vercel.com',
+      blurb: 'Frontend cloud for frameworks like Next.js.',
+      url: 'https://vercel.com',
+      image: 'https://s.wordpress.com/mshots/v1/https://vercel.com?w=800',
+    },
   ];
 
   return (
@@ -94,14 +120,20 @@ export default function NewMerlinLanding() {
           <p className="text-white/70 mt-2 max-w-2xl">A snapshot of recent deliveries. Detailed case studies available on request.</p>
           <div className="grid md:grid-cols-3 gap-4 mt-8">
             {caseStudies.map((c, i) => (
-              <div key={i} className="rounded-2xl border border-white/10 p-5">
+              <a
+                key={i}
+                href={c.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-2xl border border-white/10 p-5 hover:border-white/20 transition block"
+              >
                 <img src={c.image} alt={c.name} className="rounded-xl mb-4 object-cover w-full h-40" />
                 <div className="flex items-center justify-between">
                   <h3 className="font-medium">{c.name}</h3>
                   <span className="text-xs px-2 py-1 rounded-lg bg-white text-neutral-900">{c.metric}</span>
                 </div>
                 <p className="text-white/70 text-sm mt-2">{c.blurb}</p>
-              </div>
+              </a>
             ))}
           </div>
         </div>
