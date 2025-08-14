@@ -33,25 +33,25 @@ export default function NewMerlinLanding() {
 
   const caseStudies: CaseStudy[] = [
     {
-      name: 'Stripe',
-      metric: 'stripe.com',
-      blurb: 'Payments infrastructure for the internet.',
-      url: 'https://stripe.com',
-      image: 'https://s.wordpress.com/mshots/v1/https://stripe.com?w=800',
+      name: 'Bunker Tracker (Bulgaria)',
+      metric: 'bombshelter-bul.vercel.app',
+      blurb: 'Searchable directory of public bomb shelters across Bulgaria with a fast, mobile-first UI.',
+      url: 'https://bombshelter-bul.vercel.app/',
+      image: 'https://s.wordpress.com/mshots/v1/https://bombshelter-bul.vercel.app/?w=800',
     },
     {
-      name: 'Notion',
-      metric: 'notion.so',
-      blurb: 'Connected workspace for teams and docs.',
-      url: 'https://www.notion.so',
-      image: 'https://s.wordpress.com/mshots/v1/https://www.notion.so?w=800',
+      name: 'Svarka Online',
+      metric: 'svarka-modern.vercel.app',
+      blurb: 'Modern web version of the Bulgarian card game—play with friends, join tournaments, and climb the leaderboard.',
+      url: 'https://svarka-modern.vercel.app/',
+      image: 'https://s.wordpress.com/mshots/v1/https://svarka-modern.vercel.app/?w=800',
     },
     {
-      name: 'Vercel',
-      metric: 'vercel.com',
-      blurb: 'Frontend cloud for frameworks like Next.js.',
-      url: 'https://vercel.com',
-      image: 'https://s.wordpress.com/mshots/v1/https://vercel.com?w=800',
+      name: 'ThumbMagic AI',
+      metric: 'thumbmagic-ai.vercel.app',
+      blurb: 'AI-generated, viral-ready YouTube thumbnails from a single prompt, with quick generate and history.',
+      url: 'https://thumbmagic-ai.vercel.app/',
+      image: 'https://s.wordpress.com/mshots/v1/https://thumbmagic-ai.vercel.app/?w=800',
     },
   ];
 
@@ -123,8 +123,8 @@ export default function NewMerlinLanding() {
               <a
                 key={i}
                 href={c.url}
-                target="_blank"
-                rel="noopener noreferrer"
+            target="_blank"
+            rel="noopener noreferrer"
                 className="rounded-2xl border border-white/10 p-5 hover:border-white/20 transition block"
               >
                 <img src={c.image} alt={c.name} className="rounded-xl mb-4 object-cover w-full h-40" />
