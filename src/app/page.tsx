@@ -88,27 +88,23 @@ export default function NewMerlinLanding() {
     name: string;
     blurb: string;
     image: string;
-    clip?: string;
   };
 
   const mobileApps: MobileApp[] = [
     {
       name: 'Britanica English School',
       blurb: 'Parent/student portal with schedules, attendance, and messaging. Designed for clarity and fast daily use.',
-      image: '/mobile/britanica.png',
-      clip: 'inset(18% 58% 20% 58% round 24px)',
+      image: '/mobile/2.png',
     },
     {
       name: 'Barber Shop',
       blurb: 'Appointments, queue, and payments in a clean mobile flow. Optimized for quick booking and repeat customers.',
-      image: '/mobile/barber.png',
-      clip: 'inset(10% 58% 12% 58% round 24px)',
+      image: '/mobile/3.png',
     },
     {
       name: 'Functional Gym',
       blurb: 'Workouts, class bookings, and progress tracking with simple UX and reliable push reminders.',
-      image: '/mobile/functional-gym.png',
-      clip: 'inset(14% 58% 16% 58% round 24px)',
+      image: '/mobile/1.png',
     },
   ];
 
@@ -164,14 +160,11 @@ export default function NewMerlinLanding() {
           {mobileApps.map((app, i) => (
             <div key={i} className="rounded-2xl border border-white/10 p-5 hover:border-white/20 transition will-change-transform hover:-translate-y-1">
               <div className="relative w-full h-80 flex items-center justify-center overflow-hidden">
-                <Image
+          <Image
                   src={app.image}
                   alt={app.name}
                   fill
                   className="object-contain drop-shadow-[0_12px_36px_rgba(0,0,0,0.6)]"
-                  style={{
-                    clipPath: app.clip ?? "inset(12% 58% 12% 58% round 24px)",
-                  }}
                 />
               </div>
               <div className="font-medium mt-4">{app.name}</div>
@@ -209,7 +202,7 @@ export default function NewMerlinLanding() {
                 className="rounded-2xl border border-white/10 p-5 hover:border-white/20 transition block"
               >
                 <div className="rounded-xl mb-4 overflow-hidden">
-                  <Image
+          <Image
                     src={c.image}
                     alt={c.name}
                     width={800}
