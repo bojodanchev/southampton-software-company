@@ -84,6 +84,30 @@ export default function NewMerlinLanding() {
     },
   ];
 
+  type MobileApp = {
+    name: string;
+    blurb: string;
+    image: string;
+  };
+
+  const mobileApps: MobileApp[] = [
+    {
+      name: 'Britanica English School',
+      blurb: 'Parent/student portal with schedules, attendance, and messaging. Designed for clarity and fast daily use.',
+      image: '/mobile/britanica.svg',
+    },
+    {
+      name: 'Barber Shop',
+      blurb: 'Appointments, queue, and payments in a clean mobile flow. Optimized for quick booking and repeat customers.',
+      image: '/mobile/barber.svg',
+    },
+    {
+      name: 'Functional Gym',
+      blurb: 'Workouts, class bookings, and progress tracking with simple UX and reliable push reminders.',
+      image: '/mobile/functional-gym.svg',
+    },
+  ];
+
   return (
     <main className="min-h-screen bg-neutral-950 text-neutral-100">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
@@ -98,6 +122,7 @@ export default function NewMerlinLanding() {
           <nav className="hidden md:flex items-center gap-6 text-sm">
             <a href="#services" className="hover:text-white/80">Services</a>
             <a href="#web-apps" className="hover:text-white/80">Web apps</a>
+            <a href="#mobile-apps" className="hover:text-white/80">Mobile apps</a>
             <a href="#process" className="hover:text-white/80">Process</a>
             <a href="#contact" className="hover:text-white/80">Contact</a>
             <a href="tel:+359885166777" className="px-4 py-2 rounded-xl bg-white text-neutral-900 font-medium hover:opacity-90">Call +359 885 166 777</a>
@@ -124,6 +149,23 @@ export default function NewMerlinLanding() {
               <a href="tel:+359885166777" className="px-5 py-3 rounded-xl border border-white/20 hover:border-white/40 text-center">Call us</a>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* Mobile apps */}
+      <section id="mobile-apps" className="max-w-6xl mx-auto px-4 py-20">
+        <h2 className="text-2xl md:text-3xl font-semibold">Mobile apps</h2>
+        <p className="text-white/70 mt-2 max-w-2xl">iOS-first experiences. Screenshots below are iPhone mockups with transparent backgrounds.</p>
+        <div className="grid md:grid-cols-3 gap-4 mt-8">
+          {mobileApps.map((app, i) => (
+            <div key={i} className="rounded-2xl border border-white/10 p-5 hover:border-white/20 transition">
+              <div className="relative w-full h-80 rounded-3xl bg-white/5 border border-white/10 overflow-hidden">
+                <Image src={app.image} alt={app.name} fill className="object-contain" />
+              </div>
+              <div className="font-medium mt-4">{app.name}</div>
+              <p className="text-white/70 text-sm mt-2">{app.blurb}</p>
+            </div>
+          ))}
         </div>
       </section>
 
@@ -233,6 +275,7 @@ export default function NewMerlinLanding() {
           <div className="flex items-center gap-4">
             <a href="#services" className="hover:text-white/80">Services</a>
             <a href="#web-apps" className="hover:text-white/80">Web apps</a>
+            <a href="#mobile-apps" className="hover:text-white/80">Mobile apps</a>
             <a href="#process" className="hover:text-white/80">Process</a>
             <a href="#contact" className="hover:text-white/80">Contact</a>
           </div>
