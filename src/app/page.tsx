@@ -152,28 +152,6 @@ export default function NewMerlinLanding() {
         </div>
       </section>
 
-      {/* Mobile apps */}
-      <section id="mobile-apps" className="max-w-6xl mx-auto px-4 py-20">
-        <h2 className="text-2xl md:text-3xl font-semibold">Mobile apps</h2>
-        <p className="text-white/70 mt-2 max-w-2xl">iOS-first experiences. Screenshots below are iPhone mockups with transparent backgrounds.</p>
-        <div className="grid md:grid-cols-3 gap-6 mt-8">
-          {mobileApps.map((app, i) => (
-            <div key={i} className="rounded-2xl border border-white/10 p-5 hover:border-white/20 transition will-change-transform hover:-translate-y-1">
-              <div className="relative w-full h-80 flex items-center justify-center overflow-hidden">
-          <Image
-                  src={app.image}
-                  alt={app.name}
-                  fill
-                  className="object-contain drop-shadow-[0_12px_36px_rgba(0,0,0,0.6)]"
-                />
-              </div>
-              <div className="font-medium mt-4">{app.name}</div>
-              <p className="text-white/70 text-sm mt-2">{app.blurb}</p>
-            </div>
-          ))}
-        </div>
-      </section>
-
       {/* Services */}
       <section id="services" className="max-w-6xl mx-auto px-4 py-20">
         <h2 className="text-2xl md:text-3xl font-semibold">What we build</h2>
@@ -217,6 +195,28 @@ export default function NewMerlinLanding() {
               </a>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* Mobile apps */}
+      <section id="mobile-apps" className="max-w-6xl mx-auto px-4 py-20">
+        <h2 className="text-2xl md:text-3xl font-semibold">Mobile apps</h2>
+        <p className="text-white/70 mt-2 max-w-2xl">iOS-first experiences. Screenshots below are iPhone mockups with transparent backgrounds.</p>
+        <div className="grid md:grid-cols-3 gap-6 mt-8">
+          {mobileApps.map((app, i) => (
+            <div key={i} className="rounded-2xl border border-white/10 p-5 hover:border-white/20 transition will-change-transform hover:-translate-y-1">
+              <div className="relative w-full h-80 flex items-center justify-center overflow-hidden">
+                <Image
+                  src={app.image}
+                  alt={app.name}
+                  fill
+                  className="object-contain drop-shadow-[0_12px_36px_rgba(0,0,0,0.6)]"
+                />
+              </div>
+              <div className="font-medium mt-4">{app.name}</div>
+              <p className="text-white/70 text-sm mt-2">{app.blurb}</p>
+            </div>
+          ))}
         </div>
       </section>
 
