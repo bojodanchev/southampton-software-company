@@ -166,8 +166,7 @@ export default function NewMerlinLanding() {
                   fill
                   className="object-contain drop-shadow-[0_12px_36px_rgba(0,0,0,0.6)]"
                   style={{
-                    WebkitMaskImage: "radial-gradient(ellipse 48% 88% at 50% 52%, #000 98%, transparent 100%)",
-                    maskImage: "radial-gradient(ellipse 48% 88% at 50% 52%, #000 98%, transparent 100%)",
+                    clipPath: "inset(6% 28% 6% 28% round 24px)",
                   }}
                 />
               </div>
