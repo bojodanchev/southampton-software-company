@@ -159,8 +159,17 @@ export default function NewMerlinLanding() {
         <div className="grid md:grid-cols-3 gap-6 mt-8">
           {mobileApps.map((app, i) => (
             <div key={i} className="rounded-2xl border border-white/10 p-5 hover:border-white/20 transition will-change-transform hover:-translate-y-1">
-              <div className="relative w-full h-80 flex items-center justify-center">
-                <Image src={app.image} alt={app.name} fill className="object-contain drop-shadow-[0_12px_36px_rgba(0,0,0,0.6)]" />
+              <div className="relative w-full h-80 flex items-center justify-center overflow-hidden">
+                <Image
+                  src={app.image}
+                  alt={app.name}
+                  fill
+                  className="object-contain drop-shadow-[0_12px_36px_rgba(0,0,0,0.6)]"
+                  style={{
+                    WebkitMaskImage: "radial-gradient(ellipse 48% 88% at 50% 52%, #000 98%, transparent 100%)",
+                    maskImage: "radial-gradient(ellipse 48% 88% at 50% 52%, #000 98%, transparent 100%)",
+                  }}
+                />
               </div>
               <div className="font-medium mt-4">{app.name}</div>
               <p className="text-white/70 text-sm mt-2">{app.blurb}</p>
