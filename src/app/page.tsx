@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 
 export default function NewMerlinLanding() {
   const jsonLd = {
@@ -53,6 +54,27 @@ export default function NewMerlinLanding() {
       url: 'https://thumbmagic-ai.vercel.app/',
       image: 'https://s.wordpress.com/mshots/v1/https://thumbmagic-ai.vercel.app/?w=800',
     },
+    {
+      name: 'Musician',
+      metric: 'AI music composer',
+      blurb: 'Generate ready-to-use music for videos and ads—Whop entitlements and simple licensing built-in.',
+      url: 'https://musician-whopapp.vercel.app/',
+      image: 'https://s.wordpress.com/mshots/v1/https://musician-whopapp.vercel.app/?w=800',
+    },
+    {
+      name: 'Before/After Embed',
+      metric: 'Interactive comparison',
+      blurb: 'Lightweight before→after embed for interactive visual comparisons in blogs and product pages.',
+      url: 'https://before-after-embed.vercel.app/',
+      image: 'https://s.wordpress.com/mshots/v1/https://before-after-embed.vercel.app/?w=800',
+    },
+    {
+      name: 'AI Content Engine',
+      metric: 'Mass content repurposing',
+      blurb: 'Turn one input into many outputs with AI-optimized metadata, presets, and batch processing.',
+      url: 'https://ai-content-engine.vercel.app/',
+      image: 'https://s.wordpress.com/mshots/v1/https://ai-content-engine.vercel.app/?w=800',
+    },
   ];
 
   return (
@@ -68,7 +90,7 @@ export default function NewMerlinLanding() {
           </a>
           <nav className="hidden md:flex items-center gap-6 text-sm">
             <a href="#services" className="hover:text-white/80">Services</a>
-            <a href="#work" className="hover:text-white/80">Work</a>
+            <a href="#web-apps" className="hover:text-white/80">Web apps</a>
             <a href="#process" className="hover:text-white/80">Process</a>
             <a href="#contact" className="hover:text-white/80">Contact</a>
             <a href="tel:+359885166777" className="px-4 py-2 rounded-xl bg-white text-neutral-900 font-medium hover:opacity-90">Call +359 885 166 777</a>
@@ -113,27 +135,31 @@ export default function NewMerlinLanding() {
         </div>
       </section>
 
-      {/* Work */}
-      <section id="work" className="bg-white/5 border-y border-white/10">
+      {/* Web apps */}
+      <section id="web-apps" className="bg-white/5 border-y border-white/10">
         <div className="max-w-6xl mx-auto px-4 py-20">
-          <h2 className="text-2xl md:text-3xl font-semibold">Selected work</h2>
+          <h2 className="text-2xl md:text-3xl font-semibold">Web apps</h2>
           <p className="text-white/70 mt-2 max-w-2xl">A snapshot of recent deliveries. Detailed case studies available on request.</p>
           <div className="grid md:grid-cols-3 gap-4 mt-8">
             {caseStudies.map((c, i) => (
-              <a
+              <div
                 key={i}
-                href={c.url}
-            target="_blank"
-            rel="noopener noreferrer"
-                className="rounded-2xl border border-white/10 p-5 hover:border-white/20 transition block"
+                className="rounded-2xl border border-white/10 p-5 hover:border-white/20 transition"
               >
-                <img src={c.image} alt={c.name} className="rounded-xl mb-4 object-cover w-full h-40" />
+                <div className="rounded-xl mb-4 overflow-hidden">
+                  <Image
+                    src={c.image}
+                    alt={c.name}
+                    width={800}
+                    height={400}
+                    className="w-full h-40 object-cover"
+                  />
+                </div>
                 <div className="flex items-center justify-between">
                   <h3 className="font-medium">{c.name}</h3>
-                  <span className="text-xs px-2 py-1 rounded-lg bg-white text-neutral-900">{c.metric}</span>
                 </div>
                 <p className="text-white/70 text-sm mt-2">{c.blurb}</p>
-              </a>
+              </div>
             ))}
           </div>
         </div>
@@ -198,7 +224,7 @@ export default function NewMerlinLanding() {
           </div>
           <div className="flex items-center gap-4">
             <a href="#services" className="hover:text-white/80">Services</a>
-            <a href="#work" className="hover:text-white/80">Work</a>
+            <a href="#web-apps" className="hover:text-white/80">Web apps</a>
             <a href="#process" className="hover:text-white/80">Process</a>
             <a href="#contact" className="hover:text-white/80">Contact</a>
           </div>
