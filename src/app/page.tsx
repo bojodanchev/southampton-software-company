@@ -88,6 +88,7 @@ export default function NewMerlinLanding() {
     name: string;
     blurb: string;
     image: string;
+    clip?: string;
   };
 
   const mobileApps: MobileApp[] = [
@@ -95,16 +96,19 @@ export default function NewMerlinLanding() {
       name: 'Britanica English School',
       blurb: 'Parent/student portal with schedules, attendance, and messaging. Designed for clarity and fast daily use.',
       image: '/mobile/britanica.png',
+      clip: 'inset(18% 58% 20% 58% round 24px)',
     },
     {
       name: 'Barber Shop',
       blurb: 'Appointments, queue, and payments in a clean mobile flow. Optimized for quick booking and repeat customers.',
       image: '/mobile/barber.png',
+      clip: 'inset(10% 58% 12% 58% round 24px)',
     },
     {
       name: 'Functional Gym',
       blurb: 'Workouts, class bookings, and progress tracking with simple UX and reliable push reminders.',
       image: '/mobile/functional-gym.png',
+      clip: 'inset(14% 58% 16% 58% round 24px)',
     },
   ];
 
@@ -166,7 +170,7 @@ export default function NewMerlinLanding() {
                   fill
                   className="object-contain drop-shadow-[0_12px_36px_rgba(0,0,0,0.6)]"
                   style={{
-                    clipPath: "inset(6% 28% 6% 28% round 24px)",
+                    clipPath: app.clip ?? "inset(12% 58% 12% 58% round 24px)",
                   }}
                 />
               </div>
