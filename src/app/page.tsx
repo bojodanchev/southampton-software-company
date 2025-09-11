@@ -30,6 +30,7 @@ export default function NewMerlinLanding() {
     blurb: string;
     url: string;
     image: string;
+    slug: string;
   };
 
   const caseStudies: CaseStudy[] = [
@@ -39,6 +40,7 @@ export default function NewMerlinLanding() {
       blurb: 'Searchable directory of public bomb shelters across Bulgaria with a fast, mobile-first UI.',
       url: 'https://bombshelter-bul.vercel.app/',
       image: 'https://s.wordpress.com/mshots/v1/https://bombshelter-bul.vercel.app/?w=800',
+      slug: 'bunker-tracker',
     },
     {
       name: 'Svarka Online',
@@ -46,6 +48,7 @@ export default function NewMerlinLanding() {
       blurb: 'Modern web version of the Bulgarian card game—play with friends, join tournaments, and climb the leaderboard.',
       url: 'https://svarka-modern.vercel.app/',
       image: 'https://s.wordpress.com/mshots/v1/https://svarka-modern.vercel.app/?w=800',
+      slug: 'svarka-online',
     },
     {
       name: 'ThumbMagic AI',
@@ -53,6 +56,7 @@ export default function NewMerlinLanding() {
       blurb: 'AI-generated, viral-ready YouTube thumbnails from a single prompt, with quick generate and history.',
       url: 'https://thumbmagic-ai.vercel.app/',
       image: 'https://s.wordpress.com/mshots/v1/https://thumbmagic-ai.vercel.app/?w=800',
+      slug: 'thumbmagic-ai',
     },
     {
       name: 'Musician',
@@ -60,6 +64,7 @@ export default function NewMerlinLanding() {
       blurb: 'Generate ready-to-use music for videos and ads—Whop entitlements and simple licensing built-in.',
       url: 'https://musician-whopapp.vercel.app/',
       image: 'https://s.wordpress.com/mshots/v1/https://musician-whopapp.vercel.app/?w=800',
+      slug: 'musician',
     },
     {
       name: 'Before/After Embed',
@@ -67,6 +72,7 @@ export default function NewMerlinLanding() {
       blurb: 'Lightweight before→after embed for interactive visual comparisons in blogs and product pages.',
       url: 'https://before-after-embed.vercel.app/',
       image: 'https://s.wordpress.com/mshots/v1/https://before-after-embed.vercel.app/?w=800',
+      slug: 'before-after-embed',
     },
     {
       name: 'AI Content Engine',
@@ -74,6 +80,7 @@ export default function NewMerlinLanding() {
       blurb: 'Turn one input into many outputs with AI-optimized metadata, presets, and batch processing.',
       url: 'https://ai-content-engine.vercel.app/',
       image: 'https://s.wordpress.com/mshots/v1/https://ai-content-engine.vercel.app/?w=800',
+      slug: 'ai-content-engine',
     },
   ];
 
@@ -142,9 +149,10 @@ export default function NewMerlinLanding() {
           <p className="text-white/70 mt-2 max-w-2xl">A snapshot of recent deliveries. Detailed case studies available on request.</p>
           <div className="grid md:grid-cols-3 gap-4 mt-8">
             {caseStudies.map((c, i) => (
-              <div
+              <a
                 key={i}
-                className="rounded-2xl border border-white/10 p-5 hover:border-white/20 transition"
+                href={`/r/${c.slug}`}
+                className="rounded-2xl border border-white/10 p-5 hover:border-white/20 transition block"
               >
                 <div className="rounded-xl mb-4 overflow-hidden">
                   <Image
@@ -159,7 +167,7 @@ export default function NewMerlinLanding() {
                   <h3 className="font-medium">{c.name}</h3>
                 </div>
                 <p className="text-white/70 text-sm mt-2">{c.blurb}</p>
-              </div>
+              </a>
             ))}
           </div>
         </div>
