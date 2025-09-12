@@ -63,7 +63,7 @@ export default function NewMerlinLanding() {
       metric: 'AI music composer',
       blurb: 'Generate ready-to-use music for videos and ads—Whop entitlements and simple licensing built-in.',
       url: 'https://musician-whopapp.vercel.app/',
-      image: 'https://s.wordpress.com/mshots/v1/https://musician-whopapp.vercel.app/?w=800',
+      image: 'https://s.wordpress.com/mshots/v1/https://musician-whopapp.vercel.app/?w=800&v=2',
       slug: 'musician',
     },
     {
@@ -92,7 +92,7 @@ export default function NewMerlinLanding() {
 
   const mobileApps: MobileApp[] = [
     {
-      name: 'Britanica English School',
+      name: 'Online English School',
       blurb: 'Parent/student portal with schedules, attendance, and messaging. Designed for clarity and fast daily use.',
       image: '/mobile/2.png',
     },
@@ -206,7 +206,7 @@ export default function NewMerlinLanding() {
           {mobileApps.map((app, i) => (
             <div key={i} className="rounded-2xl border border-white/10 p-5 hover:border-white/20 transition will-change-transform hover:-translate-y-1">
               <div className="relative w-full h-80 flex items-center justify-center overflow-hidden">
-                <Image
+          <Image
                   src={app.image}
                   alt={app.name}
                   fill
