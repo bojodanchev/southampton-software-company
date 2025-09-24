@@ -22,7 +22,10 @@ npm start
 
 ## Deployment
 
-The site is configured for deployment on Vercel. Push the `main` branch to GitHub, connect the repository in the Vercel dashboard, and trigger a production deploy.
+- GitHub repository: https://github.com/bojodanchev/southampton-software-company
+- Production: https://southampton-software-company-jl6faffmp.vercel.app
+
+Push to `main` and Vercel will build and ship a new production release.
 
 ## Brand content
 
