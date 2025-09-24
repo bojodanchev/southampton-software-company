@@ -16,6 +16,13 @@ export const metadata: Metadata = {
   title: "Southampton Software Company — Software that ships",
   description:
     "Websites, apps, and automation that move the needle for businesses in Southampton, UK.",
+  icons: {
+    icon: [
+      { url: "/favicon.ico" },
+      { url: "/favicon.png", type: "image/png", sizes: "256x256" },
+    ],
+    apple: "/favicon.png",
+  },
 };
 
 export default function RootLayout({
