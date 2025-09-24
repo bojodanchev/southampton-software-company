@@ -13,6 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://southampton-software-company.vercel.app"),
   title: "Southampton Software Company — Software that ships",
   description:
     "Websites, apps, and automation that move the needle for businesses in Southampton, UK.",
@@ -22,6 +23,30 @@ export const metadata: Metadata = {
       { url: "/favicon.png", type: "image/png", sizes: "256x256" },
     ],
     apple: "/favicon.png",
+  },
+  openGraph: {
+    title: "Southampton Software Company — Software that ships",
+    description:
+      "Websites, apps, and automation that move the needle for businesses in Southampton, UK.",
+    url: "/",
+    siteName: "Southampton Software Company",
+    locale: "en_GB",
+    type: "website",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Southampton Software Company brand graphic",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Southampton Software Company — Software that ships",
+    description:
+      "Websites, apps, and automation that move the needle for businesses in Southampton, UK.",
+    images: ["/og-image.png"],
   },
 };
 
