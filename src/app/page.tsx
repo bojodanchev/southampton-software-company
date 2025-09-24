@@ -1,18 +1,19 @@
 "use client";
 import Image from "next/image";
 
-export default function NewMerlinLanding() {
+export default function SouthamptonSoftwareLanding() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    name: 'New Merlin OOD',
-    url: 'https://newmerlin.example',
-    logo: 'https://newmerlin.example/logo.png',
-    telephone: '+359885166777',
+    name: 'Southampton Software Company',
+    url: 'https://southamptonsoftware.example',
+    logo: 'https://southamptonsoftware.example/logo.png',
+    telephone: '+442380001234',
     address: {
       '@type': 'PostalAddress',
-      addressLocality: 'Sofia',
-      addressCountry: 'BG',
+      addressLocality: 'Southampton',
+      addressRegion: 'England',
+      addressCountry: 'GB',
     },
     sameAs: [],
   } as const;
@@ -117,7 +118,7 @@ export default function NewMerlinLanding() {
         <div className="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
           <a href="#home" className="flex items-center gap-2 group">
             <div className="w-8 h-8 rounded-xl bg-gradient-to-br from-indigo-500 to-sky-400" />
-            <span className="font-semibold tracking-tight">New Merlin OOD</span>
+            <span className="font-semibold tracking-tight">Southampton Software Company</span>
           </a>
           <nav className="hidden md:flex items-center gap-6 text-sm">
             <a href="#services" className="hover:text-white/80">Services</a>
@@ -125,7 +126,7 @@ export default function NewMerlinLanding() {
             <a href="#mobile-apps" className="hover:text-white/80">Mobile apps</a>
             <a href="#process" className="hover:text-white/80">Process</a>
             <a href="#contact" className="hover:text-white/80">Contact</a>
-            <a href="tel:+359885166777" className="px-4 py-2 rounded-xl bg-white text-neutral-900 font-medium hover:opacity-90">Call +359 885 166 777</a>
+            <a href="tel:+442380001234" className="px-4 py-2 rounded-xl bg-white text-neutral-900 font-medium hover:opacity-90">Call +44 23 8000 1234</a>
           </nav>
         </div>
       </header>
@@ -138,7 +139,7 @@ export default function NewMerlinLanding() {
         </div>
         <div className="max-w-6xl mx-auto px-4 py-24 md:py-32">
           <div className="max-w-2xl">
-            <p className="uppercase tracking-widest text-xs text-white/60">Sofia, Bulgaria</p>
+            <p className="uppercase tracking-widest text-xs text-white/60">Southampton, United Kingdom</p>
             <h1 className="text-4xl md:text-6xl font-semibold leading-tight mt-4">
               Software that ships
               <span className="block text-white/70">Websites, apps, and automation that move the needle</span>
@@ -146,7 +147,7 @@ export default function NewMerlinLanding() {
             <p className="text-white/70 mt-6 max-w-xl">We design, build, and ship software products—fast. From landing pages to full platforms, we focus on speed, reliability, and clean UX.</p>
             <div className="mt-8 flex flex-col sm:flex-row gap-3">
               <a href="#contact" className="px-5 py-3 rounded-xl bg-white text-neutral-900 font-medium hover:opacity-90 text-center">Request a quote</a>
-              <a href="tel:+359885166777" className="px-5 py-3 rounded-xl border border-white/20 hover:border-white/40 text-center">Call us</a>
+              <a href="tel:+442380001234" className="px-5 py-3 rounded-xl border border-white/20 hover:border-white/40 text-center">Call us</a>
             </div>
           </div>
         </div>
@@ -245,19 +246,19 @@ export default function NewMerlinLanding() {
               <input className="px-4 py-3 rounded-xl bg-neutral-900 border border-white/10" placeholder="Email or phone" />
               <textarea className="px-4 py-3 rounded-xl bg-neutral-900 border border-white/10 min-h-[120px]" placeholder="What do you want to build?" />
               <div className="flex gap-3">
-                <a href="mailto:hello@newmerlin.example" className="px-5 py-3 rounded-xl bg-white text-neutral-900 font-medium hover:opacity-90">Send inquiry</a>
-                <a href="tel:+359885166777" className="px-5 py-3 rounded-xl border border-white/20 hover:border-white/40">Call us</a>
+                <a href="mailto:hello@southamptonsoftware.example" className="px-5 py-3 rounded-xl bg-white text-neutral-900 font-medium hover:opacity-90">Send inquiry</a>
+                <a href="tel:+442380001234" className="px-5 py-3 rounded-xl border border-white/20 hover:border-white/40">Call us</a>
               </div>
             </form>
             <div className="mt-8 text-white/70 text-sm">
-              <div className="font-medium text-white">New Merlin OOD</div>
-              <div>Sofia, Bulgaria</div>
-              <div>Phone: <a className="underline" href="tel:+359885166777">+359 885 166 777</a></div>
+              <div className="font-medium text-white">Southampton Software Company</div>
+              <div>Southampton, United Kingdom</div>
+              <div>Phone: <a className="underline" href="tel:+442380001234">+44 23 8000 1234</a></div>
               <div>Company type: Software development</div>
             </div>
           </div>
           <div className="rounded-2xl overflow-hidden border border-white/10 min-h-[320px]">
-            <iframe title="Sofia, Bulgaria" className="w-full h-full min-h-[320px]" loading="lazy" referrerPolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d93984.26096421876!2d23.2521548!3d42.6954325!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40aa857cead73a05%3A0xc6f0d6400a7788c2!2sSofia%2C%20Bulgaria!5e0!3m2!1sen!2sbg!4v1690000000000"></iframe>
+            <iframe title="Southampton, United Kingdom" className="w-full h-full min-h-[320px]" loading="lazy" referrerPolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Southampton%2C%20UK&z=12&output=embed"></iframe>
           </div>
         </div>
       </section>
@@ -274,7 +275,7 @@ export default function NewMerlinLanding() {
       <footer className="max-w-6xl mx-auto px-4 py-10 text-sm text-white/60">
         <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div>
-            <div className="font-medium text-white">New Merlin OOD</div>
+            <div className="font-medium text-white">Southampton Software Company</div>
             <div>Building software products that ship</div>
           </div>
           <div className="flex items-center gap-4">
@@ -285,7 +286,7 @@ export default function NewMerlinLanding() {
             <a href="#contact" className="hover:text-white/80">Contact</a>
           </div>
         </div>
-        <div className="mt-6">© {new Date().getFullYear()} New Merlin OOD. All rights reserved.</div>
+        <div className="mt-6">© {new Date().getFullYear()} Southampton Software Company. All rights reserved.</div>
       </footer>
     </main>
   );

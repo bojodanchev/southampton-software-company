@@ -13,8 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "New Merlin OOD — Software that ships",
-  description: "Websites, apps, and automation that move the needle. Sofia, Bulgaria.",
+  title: "Southampton Software Company — Software that ships",
+  description:
+    "Websites, apps, and automation that move the needle for businesses in Southampton, UK.",
 };
 
 export default function RootLayout({
